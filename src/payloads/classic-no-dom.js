@@ -1,4 +1,4 @@
 // requires unsafe-eval
 //
 
-Function(atob(location.hash.slice(1)))();
+Function(atob((new URL(navigation.entries()[0].url)).hash.slice(1)))();
